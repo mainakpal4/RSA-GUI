@@ -18,5 +18,5 @@ This project is a GUI-based RSA encryption and decryption tool built using Pytho
 
 ```bash
 pip install pycryptodome
-python rsa_gui.py
+python rsa_gui2.py
 ```
